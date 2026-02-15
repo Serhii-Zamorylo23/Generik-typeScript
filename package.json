@@ -1,0 +1,27 @@
+{
+  "name": "generik-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Serhii-Zamorylo23/Generik-typeScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Serhii-Zamorylo23/Generik-typeScript/issues"
+  },
+  "homepage": "https://github.com/Serhii-Zamorylo23/Generik-typeScript#readme",
+  "devDependencies": {
+    "typescipt": "^1.0.0"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
